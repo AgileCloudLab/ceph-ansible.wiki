@@ -1,4 +1,4 @@
-**Pre-requisites:** The host OS must have the vagrant v2.2.0, virtualbox v5.2.22 and ansible v2.7.2 pre-installed.
+**Pre-requisites:** The host OS must have the vagrant v2.2.0, virtualbox v5.2.22 and ansible v2.7.2 pre-installed. Certain steps (1 and 7) provide instructions for configuring proxy server access settings. In case the host OS has direct access to Internet, these proxy configuration steps should be skipped.
 
 1. In case the host OS accesses Internet via a proxy server at acl-pod2.acl.st.lab.au.dk, set the following environment variables.
    ```shell
