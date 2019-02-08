@@ -1,0 +1,1 @@
+In future, we want to deploy deduplication solution inside a Kubernetes cluster. At that time, we can deploy [rook](https://rook.io/) - a Kubernetes module of Ceph.
